@@ -1,5 +1,5 @@
 class Convenio{
-    construct(fecha_inicio, fecha_fin, alumnos, num_horas){
+    constructor(fecha_inicio, fecha_fin, alumnos, num_horas){
         this.fecha_inicio = fecha_inicio;
         this.fecha_fin = fecha_fin;
         this.alumnos = alumnos;

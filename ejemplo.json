@@ -1,0 +1,20 @@
+{
+    "nombre": "urende",
+    "num_empleados": 8,
+    "convenios": [
+        {
+            "fecha_inicio": "02-11-2026",
+            "fecha_fin": "10-11-2026",
+            "alumnos": [
+                {
+                    "nombre": "Jesus",
+                    "apellidos": "Alcantara Garcia",
+                    "fecha_nac": "12-09-2006",
+                    "email": "jeahsjd@akg.com",
+                    "nota_final": 7
+                }
+            ],
+            "num_horas": 5
+        }
+    ]
+}

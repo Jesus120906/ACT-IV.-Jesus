@@ -1,5 +1,5 @@
 class Empresa{
-    construnct(nombre, num_empleados, convenios){
+    constructor(nombre, num_empleados, convenios){
         this.nombre = nombre;
         this.num_empleados = num_empleados;
         this.convenios = convenios;
